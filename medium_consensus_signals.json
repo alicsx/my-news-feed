@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.2,
+    "AGREEMENT_LEVEL": 4,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 7,
+    "timestamp": "2026-11-30T20:55:33.645764+00:00",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Extracted from text: {\n  \"SYMBOL\": \"EUR/JPY\",\n  \"ACTION\": \"SELL\",\n  \"CONFIDENCE\": 7,\n  \"ENTRY\": \"173.66504\",\n  \"STOP_LOSS...",
+    "ENTRY": "N/A",
+    "STOP_LOSS": "173.68224",
+    "TAKE_PROFIT": "173.63924",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 65.3,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 33.04440953052564,
+      "key_support": 173.6394433333333,
+      "key_resistance": 173.68223666666665,
+      "volatility": 0.06168407819768204,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
+    "SYMBOL": "EUR/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.8,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-11-30T20:55:12.533006+00:00",
+    "ENTRY": "1.08841",
+    "STOP_LOSS": "1.08858",
+    "TAKE_PROFIT": "1.08815",
+    "RISK_REWARD_RATIO": "1.53",
+    "ANALYSIS": "The EUR/USD is in a strong bearish trend with an RSI of 36.0, indicating a potential opportunity to sell. The price is near the resistance level, and a slight drop could trigger a sell signal.",
+    "ACTUAL_RR_RATIO": 1.53,
+    "QUALITY_SCORE": 65.0,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 35.95813873567232,
+      "key_support": 1.088106666666667,
+      "key_resistance": 1.0885833333333335,
+      "volatility": 0.05758869001039153,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
