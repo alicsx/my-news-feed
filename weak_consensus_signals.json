@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "SYMBOL": "GBP/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 8,
+    "timestamp": "2026-12-04T16:42:57.760426+00:00",
+    "ENTRY": "1.29974",
+    "STOP_LOSS": "1.29997",
+    "TAKE_PROFIT": "1.29939",
+    "RISK_REWARD_RATIO": "1.52",
+    "ANALYSIS": "Strong bearish trend with neutral RSI (64.6) indicates room for further downside. Price is near resistance (1.29997), making a short entry favorable with a stop above resistance and target below support.",
+    "ACTUAL_RR_RATIO": 1.52,
+    "QUALITY_SCORE": 59.0,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 64.57400401348752,
+      "key_support": 1.2993099999999997,
+      "key_resistance": 1.2999699999999998,
+      "volatility": 0.056957912927054766,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
+    "SYMBOL": "EUR/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-04T16:42:50.159951+00:00",
+    "ENTRY": "1.08370",
+    "STOP_LOSS": "1.08388",
+    "TAKE_PROFIT": "1.08343",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Strong bearish trend with neutral RSI (60.7) indicates room for further downside. Entry is near support, but the strong trend strength outweighs the proximity to support. Stop loss is placed above the immediate resistance level (1.08388) to account for volatility, and take profit targets the next logical support zone, yielding a 2:1 risk-reward ratio.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 57.8,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 60.673793560074586,
+      "key_support": 1.08342162,
+      "key_resistance": 1.08388,
+      "volatility": 0.05850914433643767,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.3,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 7,
+    "timestamp": "2026-12-04T16:43:12.407988+00:00",
+    "ENTRY": "174.05852",
+    "STOP_LOSS": "174.07667",
+    "TAKE_PROFIT": "174.03129",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Trend is STRONG_BEARISH despite weak strength, and RSI is neutral (53.1), allowing for a short position. Entry is near resistance (174.07667), with stop loss above resistance and take profit targeting support (174.00299) and beyond for a 2:1 risk-reward ratio.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 52.7,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 53.06922635110535,
+      "key_support": 174.00299333333336,
+      "key_resistance": 174.07666666666668,
+      "volatility": 0.0652945080361386,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
