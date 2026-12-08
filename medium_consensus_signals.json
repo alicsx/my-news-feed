@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "BUY",
+    "CONFIDENCE": 7.4,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 7,
+    "timestamp": "2026-12-08T04:56:12.400613+00:00",
+    "ENTRY": "0.85387",
+    "STOP_LOSS": "0.85357",
+    "TAKE_PROFIT": "0.85432",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "The STRONG_BULLISH trend with WEAK strength and RSI at 61.7 (NEUTRAL) suggests a potential upward movement. Buying at the current price with a stop loss below the support and a take profit slightly above the current price could be a reasonable strategy.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 61.4,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BULLISH",
+      "rsi": 61.72976854606051,
+      "key_support": 0.85357,
+      "key_resistance": 0.85388,
+      "volatility": 0.07215558089094551,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]

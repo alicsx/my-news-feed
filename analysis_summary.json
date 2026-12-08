@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-07T21:30:55.297867+00:00",
+  "timestamp": "2026-12-08T04:56:20.525790+00:00",
   "total_signals": 4,
   "strong_signals": 0,
-  "medium_signals": 0,
-  "weak_signals": 4,
+  "medium_signals": 1,
+  "weak_signals": 3,
   "performance_stats": {
     "total_analyses": 4,
     "success_rate": 100.0,
-    "avg_analysis_time_sec": 43.77,
+    "avg_analysis_time_sec": 43.32,
     "avg_api_response_time_sec": 0,
     "model_performance": {},
     "recent_analysis_times": [
       [
         "EUR/USD",
-        31.918097257614136
+        31.84956121444702
       ],
       [
         "GBP/USD",
-        40.89975595474243
+        39.60848045349121
       ],
       [
         "USD/CHF",
-        46.7544527053833
+        46.84667205810547
       ],
       [
         "EUR/JPY",
-        55.509111404418945
+        54.97012901306152
       ]
     ],
     "recent_api_times": []
