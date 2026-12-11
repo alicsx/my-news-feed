@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "HOLD",
+    "CONFIDENCE": 4.0,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 7,
+    "timestamp": "2026-12-11T01:13:29.765874+00:00",
+    "ENTRY": "174.07817",
+    "STOP_LOSS": "174.04961",
+    "TAKE_PROFIT": "174.11065",
+    "RISK_REWARD_RATIO": "1.1",
+    "ANALYSIS": "Trend is explicitly NEUTRAL. RSI is 32.3 (approaching oversold but not confirmed). Volatility is extremely low (0.06%), indicating a consolidation phase with no clear directional bias. Risk-reward ratio is below the 1.5 threshold. No decisive edge for BUY or SELL.",
+    "QUALITY_SCORE": 0.0,
+    "TECHNICAL_CONTEXT": {
+      "trend": "NEUTRAL",
+      "rsi": 32.33037292778026,
+      "key_support": 174.04961333333335,
+      "key_resistance": 174.1106466666667,
+      "volatility": 0.06071288714994109,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
