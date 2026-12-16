@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "GBP/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-16T05:51:41.251740+00:00",
+    "ENTRY": "1.28155",
+    "STOP_LOSS": "1.28160",
+    "TAKE_PROFIT": "1.28134",
+    "RISK_REWARD_RATIO": "4.2",
+    "ANALYSIS": "The GBP/USD is in a strong bearish trend with RSI at 34.0, indicating a potential buying opportunity. However, given the trend and low RSI, it's more likely that the price will continue to fall. A sell trade with a stop loss at the resistance level and a take profit at the support level seems reasonable.",
+    "ACTUAL_RR_RATIO": 4.2,
+    "QUALITY_SCORE": 75.4,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 33.97116047426026,
+      "key_support": 1.28134,
+      "key_resistance": 1.2815966666666665,
+      "volatility": 0.05709285728836218,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
