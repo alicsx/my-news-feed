@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.8,
+    "AGREEMENT_LEVEL": 4,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-16T03:32:32.770847+00:00",
+    "ENTRY": "173.99353",
+    "STOP_LOSS": "174.02086",
+    "TAKE_PROFIT": "173.95253",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Strong bearish trend with neutral RSI, low volatility and low risk level",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 54.6,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 47.87620983755605,
+      "key_support": 173.97268333333332,
+      "key_resistance": 174.02085666666665,
+      "volatility": 0.05702558709141704,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
