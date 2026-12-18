@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-18T05:00:17.860405+00:00",
+    "ENTRY": "1.07304",
+    "STOP_LOSS": "1.07328",
+    "TAKE_PROFIT": "1.07009",
+    "RISK_REWARD_RATIO": "12.29",
+    "ANALYSIS": "Strong bearish trend with neutral RSI (62.8), providing a reasonable opportunity to sell. Risk level is low, making it an acceptable trade with a calculated risk-reward ratio of 2.0.",
+    "ACTUAL_RR_RATIO": 12.29,
+    "QUALITY_SCORE": 70.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 62.77195873960327,
+      "key_support": 1.07297,
+      "key_resistance": 1.07328,
+      "volatility": 0.06352649895416969,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
