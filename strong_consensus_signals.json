@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-19T11:50:30.789610+00:00",
+    "ENTRY": "1.06673",
+    "STOP_LOSS": "1.06697",
+    "TAKE_PROFIT": "1.06333",
+    "RISK_REWARD_RATIO": "14.17",
+    "ANALYSIS": "Given the strong bearish trend and low RSI of 35.7, it's reasonable to sell the EUR/USD. The price is near the support level of 1.06640, providing a potential stop-loss price of 1.06710. A take-profit price of 1.06640 is set to capture potential gains while maintaining a risk-reward ratio above 1.5.",
+    "ACTUAL_RR_RATIO": 14.17,
+    "QUALITY_SCORE": 70.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 35.677747212876575,
+      "key_support": 1.0664,
+      "key_resistance": 1.0669733333333333,
+      "volatility": 0.06505369402312317,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
