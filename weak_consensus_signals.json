@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "BUY",
+    "CONFIDENCE": 7.6,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-19T13:55:32.897681+00:00",
+    "ENTRY": "0.86935",
+    "STOP_LOSS": "0.86925",
+    "TAKE_PROFIT": "0.86950",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "The strong bullish trend and neutral RSI reading suggest a potential buying opportunity. The low risk level and defined support and resistance levels further support this decision.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 57.4,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BULLISH",
+      "rsi": 57.4096433694805,
+      "key_support": 0.8692533333333333,
+      "key_resistance": 0.8695266666666667,
+      "volatility": 0.08826270182997131,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
