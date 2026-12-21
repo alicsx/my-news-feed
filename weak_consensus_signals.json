@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "HOLD",
+    "CONFIDENCE": 5.0,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-21T05:12:52.107605+00:00",
+    "ENTRY": "0.86757",
+    "STOP_LOSS": "0.87191",
+    "TAKE_PROFIT": "0.85889",
+    "RISK_REWARD_RATIO": "1.8",
+    "ANALYSIS": "Synthetic signal based on NEUTRAL trend and RSI 36.8",
+    "QUALITY_SCORE": 0.0,
+    "TECHNICAL_CONTEXT": {
+      "trend": "NEUTRAL",
+      "rsi": 36.79825579595768,
+      "key_support": 0.8673766666666665,
+      "key_resistance": 0.8677133333333332,
+      "volatility": 0.08749810050528932,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
