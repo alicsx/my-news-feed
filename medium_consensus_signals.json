@@ -1,5 +1,30 @@
 [
   {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.8,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-22T06:29:28.013291+00:00",
+    "ENTRY": "172.68620",
+    "STOP_LOSS": "172.72375",
+    "TAKE_PROFIT": "172.62988",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "The strong bearish trend and neutral RSI indicate a potential selling opportunity. The price is near resistance, which could lead to a downward move.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 61.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 41.06546285100134,
+      "key_support": 172.66562,
+      "key_resistance": 172.72374999999997,
+      "volatility": 0.06347110325200238,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
     "SYMBOL": "GBP/USD",
     "ACTION": "SELL",
     "CONFIDENCE": 7.6,
@@ -7,20 +32,20 @@
     "AGREEMENT_TYPE": "STRONG_CONSENSUS",
     "VALID_MODELS": 5,
     "TOTAL_MODELS": 9,
-    "timestamp": "2026-12-21T22:56:33.366134+00:00",
-    "ENTRY": "1.27731",
-    "STOP_LOSS": "1.27746",
-    "TAKE_PROFIT": "1.27708",
-    "RISK_REWARD_RATIO": "1.53",
-    "ANALYSIS": "Strong bearish trend and moderate RSI level (46.0) suggest a potential short opportunity. The price is close to the resistance level (1.27746), and a slight drop below the support level (1.27704) could trigger a sell signal.",
-    "ACTUAL_RR_RATIO": 1.53,
-    "QUALITY_SCORE": 62.0,
+    "timestamp": "2026-12-22T06:29:08.279750+00:00",
+    "ENTRY": "1.27581",
+    "STOP_LOSS": "1.27606",
+    "TAKE_PROFIT": "1.27544",
+    "RISK_REWARD_RATIO": "1.48",
+    "ANALYSIS": "The STRONG_BEARISH trend with a moderate strength indicates a bearish market. Although the RSI is neutral at 40.7, it's not oversold, suggesting the downward momentum might continue. Considering the risk level is LOW and the calculated risk-reward ratio is above 1.5, a SELL order is recommended.",
+    "ACTUAL_RR_RATIO": 1.48,
+    "QUALITY_SCORE": 61.8,
     "TECHNICAL_CONTEXT": {
       "trend": "STRONG_BEARISH",
-      "rsi": 45.96357535543643,
-      "key_support": 1.2770366666666666,
-      "key_resistance": 1.27745686,
-      "volatility": 0.06473042783426351,
+      "rsi": 40.66487092958988,
+      "key_support": 1.27537,
+      "key_resistance": 1.27606,
+      "volatility": 0.06508255515725975,
       "volatility_status": "OPTIMAL"
     }
   }
