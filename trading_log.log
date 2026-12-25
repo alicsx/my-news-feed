@@ -987028,3 +987028,282 @@ message: "API key not valid. Please pass a valid API key."
   groq: 57/10000 (9943 remaining)
 
 2026-12-25 15:32:06,818 - INFO - 🏁 Enhanced system execution completed successfully with signals!
+2026-12-25 19:41:48,085 - INFO - 🧠 Starting Enhanced Forex Analysis System (Advanced AI Engine)
+2026-12-25 19:41:48,085 - INFO - 🧪 Using default currency pairs: EUR/USD, GBP/USD, USD/CHF, EUR/JPY
+2026-12-25 19:41:48,085 - INFO - 🧠 Currency pairs to analyze: EUR/USD, GBP/USD, USD/CHF, EUR/JPY
+2026-12-25 19:41:48,085 - INFO - ✅ GeminiDirectSignalAgent initialized with gemini-1.5-flash
+2026-12-25 19:41:48,086 - INFO - ✨ Risk Configuration: Equity=$10000, Risk=1.0%, Kelly Cap=0.5, Max Leverage=30.0x
+2026-12-25 19:41:48,086 - INFO - ✨ Filter Mode: FLEXIBLE
+2026-12-25 19:41:48,086 - INFO - 🗂️ Starting enhanced analysis for 4 currency pairs
+2026-12-25 19:41:48,127 - WARNING - ❗ Gemini model discovery failed: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-12-25 19:41:48,241 - WARNING - ❗ Groq API returned status 401
+2026-12-25 19:41:48,730 - INFO - 🧠 Free tier Gemini models available: ['gemini-1.5-flash', 'gemini-2.0-flash-exp', 'gemini-1.5-pro']
+2026-12-25 19:41:48,730 - INFO - 🧭 google_gemini model diversity: {'gemini': 3}
+2026-12-25 19:41:48,730 - INFO - 🧭 cloudflare model diversity: {'llama': 3, 'gemma': 1, 'mistral': 1, 'qwen': 2}
+2026-12-25 19:41:48,730 - INFO - 🧭 groq model diversity: {'llama': 1, 'qwen': 2, 'mistral': 1, 'gemma': 1}
+2026-12-25 19:41:48,730 - INFO - 🧠 Total discovered models: Gemini(3), Cloudflare(7), Groq(5)
+2026-12-25 19:41:48,730 - INFO - 🧠 AI Models initialized dynamically with diversity
+2026-12-25 19:41:48,730 - INFO - 🚀 Starting enhanced analysis for EUR/USD
+2026-12-25 19:41:48,730 - INFO - 📊 API Usage Summary:
+  google_gemini: 12/1500 (1488 remaining)
+  cloudflare: 39/10000 (9961 remaining)
+  groq: 57/10000 (9943 remaining)
+
+2026-12-25 19:41:48,730 - INFO - 🚀 Starting enhanced analysis for GBP/USD
+2026-12-25 19:41:48,730 - INFO - 📊 API Usage Summary:
+  google_gemini: 12/1500 (1488 remaining)
+  cloudflare: 39/10000 (9961 remaining)
+  groq: 57/10000 (9943 remaining)
+
+2026-12-25 19:41:48,730 - INFO - 🚀 Starting enhanced analysis for USD/CHF
+2026-12-25 19:41:48,731 - INFO - 📊 API Usage Summary:
+  google_gemini: 12/1500 (1488 remaining)
+  cloudflare: 39/10000 (9961 remaining)
+  groq: 57/10000 (9943 remaining)
+
+2026-12-25 19:41:48,731 - INFO - 🚀 Starting enhanced analysis for EUR/JPY
+2026-12-25 19:41:48,731 - INFO - 📊 API Usage Summary:
+  google_gemini: 12/1500 (1488 remaining)
+  cloudflare: 39/10000 (9961 remaining)
+  groq: 57/10000 (9943 remaining)
+
+2026-12-25 19:41:48,799 - INFO - ✅ TwelveData: 500 candles for EUR/USD (4h)
+2026-12-25 19:41:56,279 - INFO - ✅ TwelveData: 500 candles for GBP/USD (4h)
+2026-12-25 19:42:03,851 - INFO - ✅ TwelveData: 500 candles for USD/CHF (4h)
+2026-12-25 19:42:11,284 - INFO - ✅ TwelveData: 500 candles for EUR/JPY (4h)
+2026-12-25 19:42:18,807 - INFO - ✅ TwelveData: 500 candles for EUR/USD (1h)
+2026-12-25 19:42:18,807 - INFO - ✅ Retrieved data: HTF=500 rows, LTF=500 rows
+2026-12-25 19:42:18,854 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:18,893 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:18,895 - INFO - ✅ EUR/USD volatility 0.06% within acceptable range
+2026-12-25 19:42:18,896 - INFO - 📊 Provider capacity: Gemini=3, Cloudflare=7, Groq=5
+2026-12-25 19:42:18,896 - INFO - 🧠 Selected diverse model: google_gemini/gemini-1.5-flash (Family: gemini)
+2026-12-25 19:42:18,896 - INFO - 🧠 Selected diverse model: cloudflare/@cf/meta/llama-3.1-8b-instruct (Family: llama)
+2026-12-25 19:42:18,896 - INFO - 🧠 Selected diverse model: cloudflare/@cf/google/gemma-3-12b-it (Family: gemma)
+2026-12-25 19:42:18,896 - INFO - 🧠 Selected diverse model: cloudflare/@cf/mistral/mistral-small-3.1-24b-instruct (Family: mistral)
+2026-12-25 19:42:18,896 - INFO - 🧠 Selected diverse model: cloudflare/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b (Family: qwen)
+2026-12-25 19:42:18,896 - INFO - 🧭 Model Diversity: {'gemini': 1, 'llama': 1, 'gemma': 1, 'mistral': 1, 'qwen': 1}
+2026-12-25 19:42:18,896 - INFO - 🧠 5 diverse models selected: [('google_gemini', 'gemini-1.5-flash'), ('cloudflare', '@cf/meta/llama-3.1-8b-instruct'), ('cloudflare', '@cf/google/gemma-3-12b-it'), ('cloudflare', '@cf/mistral/mistral-small-3.1-24b-instruct'), ('cloudflare', '@cf/deepseek-ai/deepseek-r1-distill-qwen-32b')]
+2026-12-25 19:42:18,896 - INFO - 🧠 Using 5 diverse AI models for EUR/USD
+2026-12-25 19:42:18,934 - ERROR - ❗ Gemini analysis error for EUR/USD: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-12-25 19:42:18,950 - ERROR - ❗ Cloudflare API error for EUR/USD: 410 - {"errors":[{"message":"AiError: Model has been deprecated: @cf/google/gemma-3-12b-it was deprecated on 2026-05-30. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (b5e6b530-0894-484e-a139-e54b039260b5)","code":5028}],"success":false,"result":{},"messages":[]}
+2026-12-25 19:42:18,950 - WARNING - ❗ Model cloudflare/@cf/google/gemma-3-12b-it added to failed list
+2026-12-25 19:42:18,950 - WARNING - Model route invalid/deprecated on Cloudflare: @cf/google/gemma-3-12b-it; removed from rotation.
+2026-12-25 19:42:18,952 - ERROR - ❗ Cloudflare API error for EUR/USD: 410 - {"errors":[{"message":"AiError: Model has been deprecated: @cf/deepseek-ai/deepseek-r1-distill-qwen-32b was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (00d4542e-895b-41d1-b9d8-006800addef1)","code":5028}],"success":false,"result":{},"messages":[]}
+2026-12-25 19:42:18,952 - WARNING - ❗ Model cloudflare/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b added to failed list
+2026-12-25 19:42:18,952 - WARNING - Model route invalid/deprecated on Cloudflare: @cf/deepseek-ai/deepseek-r1-distill-qwen-32b; removed from rotation.
+2026-12-25 19:42:18,962 - ERROR - ❗ Cloudflare API error for EUR/USD: 400 - {"success":false,"errors":[{"code":7000,"message":"No route for that URI"}],"messages":[],"result":null}
+2026-12-25 19:42:18,962 - WARNING - ❗ Model cloudflare/@cf/mistral/mistral-small-3.1-24b-instruct added to failed list
+2026-12-25 19:42:18,962 - WARNING - Model route invalid/deprecated on Cloudflare: @cf/mistral/mistral-small-3.1-24b-instruct; removed from rotation.
+2026-12-25 19:42:19,611 - INFO - ✅ Cloudflare-@cf/meta/llama-3.1-8b-instruct signal for EUR/USD: BUY
+2026-12-25 19:42:19,613 - INFO - 📊 Results: 1 successful, 4 failed
+2026-12-25 19:42:19,613 - INFO - 🔁 Backfilling: need 4 more successful model outputs for EUR/USD
+2026-12-25 19:42:19,660 - ERROR - ❗ Groq API error for EUR/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:19,663 - ERROR - ❗ Groq API error for EUR/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:19,666 - ERROR - ❗ Groq API error for EUR/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:19,669 - ERROR - ❗ Groq API error for EUR/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:19,670 - INFO - 📊 Signal combination for EUR/USD: {'BUY': 1, 'HOLD': 4}
+2026-12-25 19:42:19,671 - INFO - ✅ Enhanced signal for EUR/USD: HOLD (Quality: 0.0/100, Agreement: 4/9)
+2026-12-25 19:42:26,298 - INFO - ✅ TwelveData: 500 candles for GBP/USD (1h)
+2026-12-25 19:42:26,299 - INFO - ✅ Retrieved data: HTF=500 rows, LTF=500 rows
+2026-12-25 19:42:26,337 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:26,377 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:26,379 - INFO - ✅ GBP/USD volatility 0.06% within acceptable range
+2026-12-25 19:42:26,379 - INFO - 📊 Provider capacity: Gemini=3, Cloudflare=7, Groq=5
+2026-12-25 19:42:26,379 - INFO - 🧠 Selected diverse model: google_gemini/gemini-1.5-flash (Family: gemini)
+2026-12-25 19:42:26,379 - INFO - 🧠 Selected diverse model: cloudflare/@cf/meta/llama-3.1-8b-instruct (Family: llama)
+2026-12-25 19:42:26,379 - INFO - 🧠 Selected diverse model: cloudflare/@cf/qwen/qwq-32b (Family: qwen)
+2026-12-25 19:42:26,379 - INFO - 🧠 Selected diverse model: groq/mixtral-8x7b-32768 (Family: mistral)
+2026-12-25 19:42:26,379 - INFO - 🧠 Selected diverse model: groq/gemma2-9b-it (Family: gemma)
+2026-12-25 19:42:26,379 - INFO - 🧭 Model Diversity: {'gemini': 1, 'llama': 1, 'qwen': 1, 'mistral': 1, 'gemma': 1}
+2026-12-25 19:42:26,379 - INFO - 🧠 5 diverse models selected: [('google_gemini', 'gemini-1.5-flash'), ('cloudflare', '@cf/meta/llama-3.1-8b-instruct'), ('cloudflare', '@cf/qwen/qwq-32b'), ('groq', 'mixtral-8x7b-32768'), ('groq', 'gemma2-9b-it')]
+2026-12-25 19:42:26,379 - INFO - 🧠 Using 5 diverse AI models for GBP/USD
+2026-12-25 19:42:26,403 - ERROR - ❗ Gemini analysis error for GBP/USD: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-12-25 19:42:26,432 - ERROR - ❗ Cloudflare API error for GBP/USD: 410 - {"errors":[{"message":"AiError: Model has been deprecated: @cf/qwen/qwq-32b was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (36a16f15-3292-4df6-a578-eb0e1495ea3e)","code":5028}],"success":false,"result":{},"messages":[]}
+2026-12-25 19:42:26,433 - WARNING - ❗ Model cloudflare/@cf/qwen/qwq-32b added to failed list
+2026-12-25 19:42:26,433 - WARNING - Model route invalid/deprecated on Cloudflare: @cf/qwen/qwq-32b; removed from rotation.
+2026-12-25 19:42:26,433 - ERROR - ❗ Groq API error for GBP/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:26,433 - ERROR - ❗ Groq API error for GBP/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:27,037 - INFO - ✅ Cloudflare-@cf/meta/llama-3.1-8b-instruct signal for GBP/USD: BUY
+2026-12-25 19:42:27,039 - INFO - 📊 Results: 1 successful, 4 failed
+2026-12-25 19:42:27,039 - INFO - 🔁 Backfilling: need 4 more successful model outputs for GBP/USD
+2026-12-25 19:42:27,086 - ERROR - ❗ Groq API error for GBP/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:27,091 - ERROR - ❗ Groq API error for GBP/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:27,091 - ERROR - ❗ Groq API error for GBP/USD: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:28,445 - INFO - ✅ Cloudflare-@cf/meta/llama-3.3-70b-instruct-fp8-fast signal for GBP/USD: HOLD
+2026-12-25 19:42:28,447 - INFO - 📊 Signal combination for GBP/USD: {'BUY': 1, 'HOLD': 4}
+2026-12-25 19:42:28,447 - INFO - ✅ Enhanced signal for GBP/USD: HOLD (Quality: 0.0/100, Agreement: 4/9)
+2026-12-25 19:42:33,815 - INFO - ✅ TwelveData: 500 candles for USD/CHF (1h)
+2026-12-25 19:42:33,815 - INFO - ✅ Retrieved data: HTF=500 rows, LTF=500 rows
+2026-12-25 19:42:33,855 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:33,894 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:33,896 - INFO - ✅ USD/CHF volatility 0.08% within acceptable range
+2026-12-25 19:42:33,896 - INFO - 📊 Provider capacity: Gemini=3, Cloudflare=7, Groq=5
+2026-12-25 19:42:33,896 - INFO - 🧠 Selected diverse model: google_gemini/gemini-1.5-flash (Family: gemini)
+2026-12-25 19:42:33,896 - INFO - 🧠 Selected diverse model: cloudflare/@cf/meta/llama-3.1-8b-instruct (Family: llama)
+2026-12-25 19:42:33,896 - INFO - 🧠 Selected diverse model: groq/qwen-2.5-32b (Family: qwen)
+2026-12-25 19:42:33,896 - INFO - 🧠 Selected diverse model: groq/mixtral-8x7b-32768 (Family: mistral)
+2026-12-25 19:42:33,896 - INFO - 🧠 Selected diverse model: groq/gemma2-9b-it (Family: gemma)
+2026-12-25 19:42:33,896 - INFO - 🧭 Model Diversity: {'gemini': 1, 'llama': 1, 'qwen': 1, 'mistral': 1, 'gemma': 1}
+2026-12-25 19:42:33,896 - INFO - 🧠 5 diverse models selected: [('google_gemini', 'gemini-1.5-flash'), ('cloudflare', '@cf/meta/llama-3.1-8b-instruct'), ('groq', 'qwen-2.5-32b'), ('groq', 'mixtral-8x7b-32768'), ('groq', 'gemma2-9b-it')]
+2026-12-25 19:42:33,897 - INFO - 🧠 Using 5 diverse AI models for USD/CHF
+2026-12-25 19:42:33,921 - ERROR - ❗ Gemini analysis error for USD/CHF: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-12-25 19:42:33,948 - ERROR - ❗ Groq API error for USD/CHF: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:33,949 - ERROR - ❗ Groq API error for USD/CHF: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:33,956 - ERROR - ❗ Groq API error for USD/CHF: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:34,597 - WARNING - ⚠️ JSON error in Cloudflare-@cf/meta/llama-3.1-8b-instruct response for USD/CHF, trying text extraction: Expecting property name enclosed in double quotes: line 6 column 27 (char 112)
+2026-12-25 19:42:34,597 - INFO - ✅ Cloudflare-@cf/meta/llama-3.1-8b-instruct text-extracted signal for USD/CHF: SELL
+2026-12-25 19:42:34,600 - INFO - 📊 Results: 1 successful, 4 failed
+2026-12-25 19:42:34,600 - INFO - 🔁 Backfilling: need 4 more successful model outputs for USD/CHF
+2026-12-25 19:42:34,649 - ERROR - ❗ Groq API error for USD/CHF: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:34,654 - ERROR - ❗ Groq API error for USD/CHF: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:36,097 - INFO - ✅ Cloudflare-@cf/meta/llama-3.3-70b-instruct-fp8-fast signal for USD/CHF: SELL
+2026-12-25 19:42:38,438 - INFO - ✅ Cloudflare-@cf/meta/llama-4-scout-17b-16e-instruct signal for USD/CHF: SELL
+2026-12-25 19:42:38,440 - INFO - 📊 Signal combination for USD/CHF: {'SELL': 5}
+2026-12-25 19:42:38,440 - INFO - ✅ Enhanced signal for USD/CHF: SELL (Quality: 59.5/100, Agreement: 5/9)
+2026-12-25 19:42:41,312 - INFO - ✅ TwelveData: 500 candles for EUR/JPY (1h)
+2026-12-25 19:42:41,313 - INFO - ✅ Retrieved data: HTF=500 rows, LTF=500 rows
+2026-12-25 19:42:41,352 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:41,392 - INFO - ✅ Successfully calculated 43 indicators for 480 rows
+2026-12-25 19:42:41,394 - INFO - ✅ EUR/JPY volatility 0.06% within acceptable range
+2026-12-25 19:42:41,394 - INFO - 📊 Provider capacity: Gemini=3, Cloudflare=7, Groq=5
+2026-12-25 19:42:41,394 - INFO - 🧠 Selected diverse model: google_gemini/gemini-1.5-flash (Family: gemini)
+2026-12-25 19:42:41,394 - INFO - 🧠 Selected diverse model: cloudflare/@cf/meta/llama-3.1-8b-instruct (Family: llama)
+2026-12-25 19:42:41,394 - INFO - 🧠 Selected diverse model: groq/qwen-2.5-32b (Family: qwen)
+2026-12-25 19:42:41,394 - INFO - 🧠 Selected diverse model: groq/mixtral-8x7b-32768 (Family: mistral)
+2026-12-25 19:42:41,394 - INFO - 🧠 Selected diverse model: groq/gemma2-9b-it (Family: gemma)
+2026-12-25 19:42:41,394 - INFO - 🧭 Model Diversity: {'gemini': 1, 'llama': 1, 'qwen': 1, 'mistral': 1, 'gemma': 1}
+2026-12-25 19:42:41,394 - INFO - 🧠 5 diverse models selected: [('google_gemini', 'gemini-1.5-flash'), ('cloudflare', '@cf/meta/llama-3.1-8b-instruct'), ('groq', 'qwen-2.5-32b'), ('groq', 'mixtral-8x7b-32768'), ('groq', 'gemma2-9b-it')]
+2026-12-25 19:42:41,394 - INFO - 🧠 Using 5 diverse AI models for EUR/JPY
+2026-12-25 19:42:41,417 - ERROR - ❗ Gemini analysis error for EUR/JPY: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-12-25 19:42:41,445 - ERROR - ❗ Groq API error for EUR/JPY: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:41,446 - ERROR - ❗ Groq API error for EUR/JPY: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:41,450 - ERROR - ❗ Groq API error for EUR/JPY: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:41,994 - INFO - ✅ Cloudflare-@cf/meta/llama-3.1-8b-instruct signal for EUR/JPY: BUY
+2026-12-25 19:42:41,997 - INFO - 📊 Results: 1 successful, 4 failed
+2026-12-25 19:42:41,997 - INFO - 🔁 Backfilling: need 4 more successful model outputs for EUR/JPY
+2026-12-25 19:42:42,041 - ERROR - ❗ Groq API error for EUR/JPY: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:42,058 - ERROR - ❗ Groq API error for EUR/JPY: 401 - {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
+
+2026-12-25 19:42:43,501 - INFO - ✅ Cloudflare-@cf/meta/llama-3.3-70b-instruct-fp8-fast signal for EUR/JPY: BUY
+2026-12-25 19:42:44,781 - INFO - ✅ Cloudflare-@cf/meta/llama-4-scout-17b-16e-instruct signal for EUR/JPY: BUY
+2026-12-25 19:42:44,783 - INFO - 📊 Signal combination for EUR/JPY: {'BUY': 5}
+2026-12-25 19:42:44,783 - INFO - ✅ Enhanced signal for EUR/JPY: BUY (Quality: 63.4/100, Agreement: 5/9)
+2026-12-25 19:42:44,783 - INFO - 📊 Enhanced analysis complete. 4 valid signals
+2026-12-25 19:42:44,783 - INFO - 📈 Performance Statistics: {
+  "total_analyses": 4,
+  "success_rate": 100.0,
+  "avg_analysis_time_sec": 44.1,
+  "avg_api_response_time_sec": 0,
+  "model_performance": {},
+  "recent_analysis_times": [
+    [
+      "EUR/USD",
+      30.94054079055786
+    ],
+    [
+      "GBP/USD",
+      39.716623067855835
+    ],
+    [
+      "USD/CHF",
+      49.70989537239075
+    ],
+    [
+      "EUR/JPY",
+      56.052268743515015
+    ]
+  ],
+  "recent_api_times": []
+}
+2026-12-25 19:42:44,783 - INFO - 📁 Current directory for file saving: /home/runner/work/my-news-feed/my-news-feed
+2026-12-25 19:42:44,784 - INFO - 📝 0 strong signals saved
+2026-12-25 19:42:44,784 - INFO - 📝 1 medium signals saved
+2026-12-25 19:42:44,784 - INFO - 📝 3 weak signals saved
+2026-12-25 19:42:44,785 - INFO - 📝 Analysis summary saved
+2026-12-25 19:42:44,785 - INFO - ✅ File strong_consensus_signals.json successfully created
+2026-12-25 19:42:44,785 - INFO - ✅ File medium_consensus_signals.json successfully created
+2026-12-25 19:42:44,785 - INFO - ✅ File weak_consensus_signals.json successfully created
+2026-12-25 19:42:44,785 - INFO - ✅ File analysis_summary.json successfully created
+2026-12-25 19:42:44,785 - INFO - 📊 Enhanced Results Summary:
+2026-12-25 19:42:44,785 - INFO - 🟢 Strong signals: 4
+2026-12-25 19:42:44,785 - INFO - 🟡 Medium signals: 2
+2026-12-25 19:42:44,785 - INFO - 🔴 Weak signals: 2
+2026-12-25 19:42:44,785 - INFO - 📈 Average Quality Score: 30.7/100
+2026-12-25 19:42:44,785 - INFO -   🟢 ✅ EUR/JPY: BUY (Quality: 63.4/100, Conf: 6.8/10) | Entry: 173.36496 | SL: 173.22898 | TP: 174.14099 | RR: 5.71:1
+2026-12-25 19:42:44,785 - INFO -   🔴 ⚠️ USD/CHF: SELL (Quality: 59.5/100, Conf: 6.6/10) | Entry: N/A | SL: 0.86376 | TP: 0.86369 | RR: 1.33:1
+2026-12-25 19:42:44,785 - INFO -   🟦 ⚠️ EUR/USD: HOLD (Quality: 0.0/100, Conf: 5.0/10) | Entry: 1.07043 | SL: 1.07578 | TP: 1.05973 | RR: N/A:1
+2026-12-25 19:42:44,785 - INFO -   🟦 ⚠️ GBP/USD: HOLD (Quality: 0.0/100, Conf: 5.0/10) | Entry: 1.27915 | SL: 1.27884 | TP: 1.27926 | RR: N/A:1
+2026-12-25 19:42:44,785 - INFO - 📦 Data Source Statistics:
+2026-12-25 19:42:44,785 - INFO -   twelvedata: 4 pairs
+2026-12-25 19:42:44,785 - INFO -   yahoo: 0 pairs
+2026-12-25 19:42:44,785 - INFO -   synthetic: 0 pairs
+2026-12-25 19:42:44,785 - INFO - ⚙️ Enhanced Performance Statistics:
+2026-12-25 19:42:44,786 - INFO -   Total Analyses: 4
+2026-12-25 19:42:44,786 - INFO -   Success Rate: 100.0%
+2026-12-25 19:42:44,786 - INFO -   Avg Analysis Time: 44.1s
+2026-12-25 19:42:44,786 - INFO -   Avg API Response Time: 0s
+2026-12-25 19:42:44,786 - INFO - 📊 API Usage Summary:
+  google_gemini: 16/1500 (1484 remaining)
+  cloudflare: 52/10000 (9948 remaining)
+  groq: 76/10000 (9924 remaining)
+
+2026-12-25 19:42:44,786 - INFO - 🏁 Enhanced system execution completed successfully with signals!
