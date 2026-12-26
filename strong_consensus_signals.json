@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "EUR/JPY",
+    "ACTION": "BUY",
+    "CONFIDENCE": 7.6,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-26T12:50:08.083533+00:00",
+    "ENTRY": "173.49184",
+    "STOP_LOSS": "173.20634",
+    "TAKE_PROFIT": "175.99065",
+    "RISK_REWARD_RATIO": "8.75",
+    "ANALYSIS": "Strong bullish trend with neutral RSI, indicating a potential upward momentum. Entry at current price, stop loss at support level, and take profit at resistance level.",
+    "ACTUAL_RR_RATIO": 8.75,
+    "QUALITY_SCORE": 70.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "BULLISH",
+      "rsi": 54.050128595506386,
+      "key_support": 173.20633999999995,
+      "key_resistance": 173.49818708,
+      "volatility": 0.0626829049150866,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
