@@ -1,30 +1,5 @@
 [
   {
-    "SYMBOL": "USD/CHF",
-    "ACTION": "SELL",
-    "CONFIDENCE": 7.6,
-    "AGREEMENT_LEVEL": 5,
-    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
-    "VALID_MODELS": 5,
-    "TOTAL_MODELS": 9,
-    "timestamp": "2026-12-26T14:45:08.821444+00:00",
-    "ENTRY": "0.85937",
-    "RISK_REWARD_RATIO": "1.6",
-    "ANALYSIS": "Given the strong bearish trend and neutral RSI, selling the pair at current price seems like a reasonable decision. The risk level is low, making it a relatively safe trade.",
-    "STOP_LOSS": "0.85942",
-    "TAKE_PROFIT": "0.85929",
-    "ACTUAL_RR_RATIO": 1.6,
-    "QUALITY_SCORE": 65.4,
-    "TECHNICAL_CONTEXT": {
-      "trend": "BEARISH",
-      "rsi": 32.58685566502504,
-      "key_support": 0.8589166666666666,
-      "key_resistance": 0.85941842,
-      "volatility": 0.08809539216474845,
-      "volatility_status": "OPTIMAL"
-    }
-  },
-  {
     "SYMBOL": "EUR/JPY",
     "ACTION": "BUY",
     "CONFIDENCE": 7.6,
@@ -32,20 +7,20 @@
     "AGREEMENT_TYPE": "STRONG_CONSENSUS",
     "VALID_MODELS": 5,
     "TOTAL_MODELS": 9,
-    "timestamp": "2026-12-26T14:45:16.286147+00:00",
-    "ENTRY": "173.58830",
-    "STOP_LOSS": "173.49819",
-    "TAKE_PROFIT": "173.72347",
+    "timestamp": "2026-12-26T18:45:39.553500+00:00",
+    "ENTRY": "173.41205",
+    "STOP_LOSS": "173.18042",
+    "TAKE_PROFIT": "173.75949",
     "RISK_REWARD_RATIO": "1.5",
-    "ANALYSIS": "Strong bullish trend with neutral RSI, suggesting a potential continuation of the upward movement. The risk level is low, making it a relatively safe entry point.",
+    "ANALYSIS": "Bullish trend with neutral RSI, indicating a potential upward movement.",
     "ACTUAL_RR_RATIO": 1.5,
     "QUALITY_SCORE": 64.9,
     "TECHNICAL_CONTEXT": {
       "trend": "BULLISH",
-      "rsi": 57.07674195055752,
-      "key_support": 173.49818708,
-      "key_resistance": 173.63342666666665,
-      "volatility": 0.06277960552955712,
+      "rsi": 48.06178240616924,
+      "key_support": 173.18042333333335,
+      "key_resistance": 173.49818708,
+      "volatility": 0.0639484344977536,
       "volatility_status": "OPTIMAL"
     }
   }
