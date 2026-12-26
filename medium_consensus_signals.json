@@ -1,5 +1,30 @@
 [
   {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.6,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-26T05:36:09.137681+00:00",
+    "ENTRY": "0.86052",
+    "STOP_LOSS": "0.86185",
+    "TAKE_PROFIT": "0.85852",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Strong bearish trend and neutral RSI (36.0) suggest a potential short opportunity, with a calculated stop-loss at resistance (0.86185) and take-profit at support (0.85963).",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 64.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "BEARISH",
+      "rsi": 36.0103126878949,
+      "key_support": 0.8596266666666667,
+      "key_resistance": 0.86185158,
+      "volatility": 0.0868150264013039,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
     "SYMBOL": "EUR/JPY",
     "ACTION": "BUY",
     "CONFIDENCE": 7.6,
@@ -7,20 +32,20 @@
     "AGREEMENT_TYPE": "STRONG_CONSENSUS",
     "VALID_MODELS": 5,
     "TOTAL_MODELS": 9,
-    "timestamp": "2026-12-25T23:51:57.968759+00:00",
-    "ENTRY": "173.74885",
-    "STOP_LOSS": "173.62529",
-    "TAKE_PROFIT": "173.93419",
+    "timestamp": "2026-12-26T05:36:17.571832+00:00",
+    "ENTRY": "173.10410",
+    "STOP_LOSS": "172.85822",
+    "TAKE_PROFIT": "173.47292",
     "RISK_REWARD_RATIO": "1.5",
-    "ANALYSIS": "The EUR/JPY has a moderate bullish trend and a neutral RSI of 68.3, indicating a potential buying opportunity. The low risk level and moderate volatility further support this decision.",
+    "ANALYSIS": "Strong bullish trend with neutral RSI, suitable for a buy entry with a stop loss at the support level and a take profit at the resistance level.",
     "ACTUAL_RR_RATIO": 1.5,
-    "QUALITY_SCORE": 61.9,
+    "QUALITY_SCORE": 63.4,
     "TECHNICAL_CONTEXT": {
       "trend": "BULLISH",
-      "rsi": 68.25442319577871,
-      "key_support": 173.62529333333336,
-      "key_resistance": 173.8074641,
-      "volatility": 0.0608856815601306,
+      "rsi": 39.23495564884674,
+      "key_support": 172.85822,
+      "key_resistance": 173.40602666666666,
+      "volatility": 0.06191381569723171,
       "volatility_status": "OPTIMAL"
     }
   }
