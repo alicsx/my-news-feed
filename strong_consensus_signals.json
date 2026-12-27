@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.6,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-27T13:00:41.373152+00:00",
+    "ENTRY": "0.86219",
+    "STOP_LOSS": "0.86221",
+    "TAKE_PROFIT": "0.85723",
+    "RISK_REWARD_RATIO": "248.0",
+    "ANALYSIS": "Strong bearish trend and neutral RSI indicate a potential sell opportunity with a calculated stop-loss and take-profit.",
+    "ACTUAL_RR_RATIO": 248.0,
+    "QUALITY_SCORE": 70.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "BEARISH",
+      "rsi": 56.084678642888676,
+      "key_support": 0.8621666666666667,
+      "key_resistance": 0.8622133333333334,
+      "volatility": 0.0901368312557457,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
