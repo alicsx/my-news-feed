@@ -1,5 +1,30 @@
 [
   {
+    "SYMBOL": "EUR/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 5,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-28T16:14:23.371063+00:00",
+    "ENTRY": "1.06708",
+    "TAKE_PROFIT": "1.06687",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "The strong bearish trend with moderate strength and low risk level suggests a sell opportunity. Although the RSI is neutral, the trend's strength outweighs this factor.",
+    "STOP_LOSS": "1.06722",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 61.9,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 39.218016134973524,
+      "key_support": 1.0667899999999997,
+      "key_resistance": 1.0672199999999998,
+      "volatility": 0.06859953847569569,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
     "SYMBOL": "EUR/JPY",
     "ACTION": "BUY",
     "CONFIDENCE": 7.4,
@@ -7,20 +32,20 @@
     "AGREEMENT_TYPE": "STRONG_CONSENSUS",
     "VALID_MODELS": 5,
     "TOTAL_MODELS": 9,
-    "timestamp": "2026-12-28T05:56:23.164785+00:00",
-    "ENTRY": "173.47149",
-    "STOP_LOSS": "173.44382",
-    "TAKE_PROFIT": "173.51299",
+    "timestamp": "2026-12-28T16:14:48.167001+00:00",
+    "ENTRY": "173.51260",
+    "STOP_LOSS": "173.50937",
+    "TAKE_PROFIT": "173.51745",
     "RISK_REWARD_RATIO": "1.5",
-    "ANALYSIS": "The EUR/JPY is in a bullish trend with moderate strength. The RSI is neutral, not indicating overbought conditions. With low risk level and moderate volatility, the trade is considered low-risk and potentially profitable.",
+    "ANALYSIS": "Bullish trend with moderate strength and neutral RSI, indicating a potential buying opportunity. Risk level is low and volatility is minimal.",
     "ACTUAL_RR_RATIO": 1.5,
-    "QUALITY_SCORE": 61.9,
+    "QUALITY_SCORE": 60.4,
     "TECHNICAL_CONTEXT": {
       "trend": "BULLISH",
-      "rsi": 51.47361707170912,
-      "key_support": 173.4438233333333,
-      "key_resistance": 173.53971666666664,
-      "volatility": 0.06559350988520139,
+      "rsi": 47.68410812029507,
+      "key_support": 173.50937333333331,
+      "key_resistance": 173.54886666666664,
+      "volatility": 0.06606121700676873,
       "volatility_status": "OPTIMAL"
     }
   }
