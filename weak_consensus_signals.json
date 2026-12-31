@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "SYMBOL": "GBP/USD",
+    "ACTION": "SELL",
+    "CONFIDENCE": 8.0,
+    "AGREEMENT_LEVEL": 4,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-31T20:52:27.104980+00:00",
+    "ENTRY": "1.26715",
+    "STOP_LOSS": "1.26723",
+    "TAKE_PROFIT": "1.26703",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Strong bearish trend with moderate strength and RSI in neutral territory, indicating a potential continuation of the downtrend",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 59.1,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BEARISH",
+      "rsi": 35.22361978010121,
+      "key_support": 1.2669399999999997,
+      "key_resistance": 1.2672299999999999,
+      "volatility": 0.06144995135607927,
+      "volatility_status": "OPTIMAL"
+    }
+  },
+  {
+    "SYMBOL": "USD/CHF",
+    "ACTION": "SELL",
+    "CONFIDENCE": 7.0,
+    "AGREEMENT_LEVEL": 3,
+    "AGREEMENT_TYPE": "STRONG_CONSENSUS",
+    "VALID_MODELS": 5,
+    "TOTAL_MODELS": 9,
+    "timestamp": "2026-12-31T20:52:36.230185+00:00",
+    "ENTRY": "0.87447",
+    "STOP_LOSS": "0.87449",
+    "TAKE_PROFIT": "0.87444",
+    "RISK_REWARD_RATIO": "1.5",
+    "ANALYSIS": "Strong bullish trend with weak strength is contradictory, and RSI is overbought. Considering the LOW risk level, a cautious sell is advised.",
+    "ACTUAL_RR_RATIO": 1.5,
+    "QUALITY_SCORE": 45.3,
+    "TECHNICAL_CONTEXT": {
+      "trend": "STRONG_BULLISH",
+      "rsi": 70.95462283640347,
+      "key_support": 0.8742500000000002,
+      "key_resistance": 0.8744900000000001,
+      "volatility": 0.0802588009113226,
+      "volatility_status": "OPTIMAL"
+    }
+  }
+]
